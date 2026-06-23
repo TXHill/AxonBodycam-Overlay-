@@ -1,20 +1,24 @@
-# bodycam_png_overlay v1.21
+- Features
 
-Built from v1.19.
+- Axon-style bodycam overlay
+- Adjustable position and size in-game
+- READY display state
+- Recording / stealth recording display state
+- Shutoff/off phase with a blank display
+- Front triad LED light bars
+- Top display status light
+- Clickable bodycam power and volume controls
+- Bodycam startup/audio sound support
+- Saved layout position and size
+- Configurable keybinds and commands
 
-Fix:
-- Replaced the front triad LED shapes with simple straight line bars.
-- The LED bars can now be adjusted in `html/style.css` using:
-  - `left`
-  - `top`
-  - `width`
-  - `height`
-  - `rotate(...)`
+- Controls
 
-Commands:
-- `/bodycam` or F7 toggles shutoff - READY.
-- `/bodycamrecord` or F9 switches READY - STEALTH RECORDING.
-- `/bodycamcontrols` or F10 enables clickable power/volume buttons.
-- `/bodycamaudio` tests the sound.
-- `/bodycamedit` move/resize mode.
-- `/bodycamreset` reset saved layout.
+| Key / Command | Action |
+| --- | --- |
+| `F7` or `/bodycam` | Toggle bodycam power on/off |
+| `F9` or `/bodycamrecord` | Toggle recording / stealth recording |
+| `F10` or `/bodycamcontrols` | Enable clickable bodycam controls |
+| `/bodycamedit` | Move and resize the bodycam UI |
+| `/bodycamreset` | Reset saved bodycam position and size |
+| `/bodycamaudio` | Test the bodycam sound |
