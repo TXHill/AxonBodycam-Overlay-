@@ -1,3 +1,6 @@
+A FiveM NUI resource that adds an adjustable Axon-style bodycam overlay using a PNG bodycam image, dynamic display states, LED effects, clickable controls, and sound effects.
+
+
 - Features
 
 - Axon-style bodycam overlay
