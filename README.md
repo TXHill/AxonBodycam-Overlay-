@@ -12,8 +12,8 @@ Fix:
   - `rotate(...)`
 
 Commands:
-- `/bodycam` or F7 toggles shutoff <-> READY.
-- `/bodycamrecord` or F9 switches READY <-> STEALTH RECORDING.
+- `/bodycam` or F7 toggles shutoff - READY.
+- `/bodycamrecord` or F9 switches READY - STEALTH RECORDING.
 - `/bodycamcontrols` or F10 enables clickable power/volume buttons.
 - `/bodycamaudio` tests the sound.
 - `/bodycamedit` move/resize mode.
